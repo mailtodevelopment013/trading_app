@@ -3,7 +3,6 @@
 
 A simulated stock-trading app built for the Flutter assignment. It has a mock real-time market feed, multiple persistent watchlists, a validated Buy/Sell ticket, and a holdings screen with live P&L. There is no backend: all prices come from an in-app mock feed.
 
-- **Walkthrough video:** `<add Loom / screen-recording link here>`
 - **Repository:** https://github.com/pawanv013/trading_app
 
 ---
